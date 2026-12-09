@@ -3,7 +3,7 @@
 **English · [Français](README.md)**
 
 **Proprietary documentation — all rights reserved.** No reuse beyond GitHub platform functions is authorized without the rights holders' written consent. [Rights notice](NOTICE.md).
-[Elyne Corp product map](https://github.com/deharoalexandre-cyber/deharoalexandre-cyber)
+[Elyne Corp product map](https://github.com/ELYNE-CORP#readme)
 
 ELD coordinates laboratory qualification campaigns. It checks scope, initial state, evidence, and recovery gates; it starts approved stages, consolidates results, and produces a traceable report. Elyne Red selects and executes offensive actions within the authorized scenario; ELD directs the laboratory workflow. The catalogue lists ELD as **Laboratory**.
 
